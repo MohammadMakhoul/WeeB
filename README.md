@@ -47,5 +47,5 @@ Add screenshots of the project here.
 Mohammad Makhoul
 
 LinkedIn:
-[:contentReference[oaicite:0]{index=0}](https://www.linkedin.com/posts/mohammad-makhoul_webdevelopment-ai-vibecoding-activity-7464694808037498880-hEJi?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEn5EvkBzB3PyR6-4m77k0MsXqcktRsmER8)
+[WeeB project post](https://www.linkedin.com/posts/mohammad-makhoul_webdevelopment-ai-vibecoding-activity-7464694808037498880-hEJi?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEn5EvkBzB3PyR6-4m77k0MsXqcktRsmER8)
 
