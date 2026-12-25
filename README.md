@@ -40,7 +40,7 @@ The goal of this project was to strengthen my web development skills by building
 
 ## 📸 Preview
 
-Add screenshots of the project here.
+![WeeB home page](Photo/preview.jpg)
 
 ## 👨‍💻 Author
 
